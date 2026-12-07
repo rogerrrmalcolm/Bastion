@@ -1,7 +1,7 @@
 # Repository source map
 
 Repository: `rogerrrmalcolm/Bastion`  
-Checked on: 2026-11-18 (America/Toronto)  
+Checked on: 2026-12-06 (America/Toronto)  
 Source revision: `8d6f8c885d4e91149e0449931ac7552c5f83454f`
 
 Generated automatically from tracked files. This records repository housekeeping; it does not represent a feature change.
